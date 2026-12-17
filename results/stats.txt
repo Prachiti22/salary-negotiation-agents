@@ -1,0 +1,45 @@
+Scenarios (paired across setups): 100
+Point estimate: {'dom_c': True, 'dom_r': True, 'ne_rag_rag': True, 'ne_unique_rag_rag': True, 'pd': False, 'pareto_D_over_A': True}
+Share of bootstrap resamples where each property holds:
+  dom_c                0.67
+  dom_r                0.51
+  ne_rag_rag           0.88
+  ne_unique_rag_rag    0.76
+  pd                   0.01
+  pareto_D_over_A      0.49
+
+Paired differences (mean $, 95% CI, sign-flip p):
+  B_cand_rag - A_baseline    candidate       131  CI (-445.7861, 739.6587)  p=0.6765
+  B_cand_rag - A_baseline    recruiter      -271  CI (-1001.963, 313.5859)  p=0.4433
+  B_cand_rag - A_baseline    joint          -140  CI (-1106.7896, 746.6268)  p=0.7696
+  C_rec_rag - A_baseline     candidate      -496  CI (-1078.5231, 99.2942)  p=0.0979
+  C_rec_rag - A_baseline     recruiter        91  CI (-667.7405, 758.4865)  p=0.8192
+  C_rec_rag - A_baseline     joint          -405  CI (-1331.7197, 460.9616)  p=0.399
+  D_both_rag - A_baseline    candidate       384  CI (-311.0478, 1062.6522)  p=0.2872
+  D_both_rag - A_baseline    recruiter        37  CI (-447.0451, 466.2862)  p=0.877
+  D_both_rag - A_baseline    joint           420  CI (-388.4497, 1215.5282)  p=0.3281
+  D_both_rag - B_cand_rag    candidate       253  CI (-447.7149, 946.535)  p=0.4985
+  D_both_rag - B_cand_rag    recruiter       307  CI (-181.5162, 858.5013)  p=0.2542
+  D_both_rag - B_cand_rag    joint           560  CI (-311.8805, 1482.6724)  p=0.2348
+  D_both_rag - C_rec_rag     candidate       879  CI (306.0166, 1510.2492)  p=0.006
+  D_both_rag - C_rec_rag     recruiter       -54  CI (-555.5763, 478.9414)  p=0.8476
+  D_both_rag - C_rec_rag     joint           825  CI (-5.8264, 1730.5084)  p=0.0758
+
+Failed deals when a deal was possible vs Chatterjee-Samuelson (exact McNemar p):
+  A_baseline  LLM 0.56 CI (0.4222, 0.6889)  CS 0.36  p=0.0636  (n=45)
+  B_cand_rag  LLM 0.47 CI (0.3111, 0.6222)  CS 0.36  p=0.4244  (n=45)
+  C_rec_rag   LLM 0.62 CI (0.4889, 0.7556)  CS 0.36  p=0.0118  (n=45)
+  D_both_rag  LLM 0.47 CI (0.3333, 0.6222)  CS 0.36  p=0.3593  (n=45)
+
+Candidate share of surplus (deals reached):
+  A_baseline  0.603  CI (0.456, 0.7398)  deals=20
+  B_cand_rag  0.674  CI (0.5476, 0.7921)  deals=24
+  C_rec_rag   0.374  CI (0.237, 0.5159)  deals=17
+  D_both_rag  0.6  CI (0.4783, 0.7147)  deals=24
+
+Cost-of-delay sensitivity (re-scored with each discount factor):
+  delta=1.00  NE(RAG,RAG)=True  PD=False  Pareto D>A=False  |  boot NE 0.90, PD 0.01, Pareto 0.40
+  delta=0.95  NE(RAG,RAG)=True  PD=False  Pareto D>A=True  |  boot NE 0.89, PD 0.01, Pareto 0.49
+  delta=0.90  NE(RAG,RAG)=True  PD=False  Pareto D>A=True  |  boot NE 0.88, PD 0.01, Pareto 0.58
+  delta=0.85  NE(RAG,RAG)=True  PD=False  Pareto D>A=True  |  boot NE 0.84, PD 0.00, Pareto 0.68
+  delta=0.80  NE(RAG,RAG)=True  PD=False  Pareto D>A=True  |  boot NE 0.81, PD 0.00, Pareto 0.77

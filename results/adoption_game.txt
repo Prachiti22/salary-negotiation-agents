@@ -1,0 +1,11 @@
+AI adoption game: mean (std) utility in $, discounted by delay
+
+candidate=no_rag recruiter=no_rag -> candidate     1,056 (2,649) | recruiter       869 (2,998)
+candidate=no_rag recruiter=rag    -> candidate       561 (1,909) | recruiter       960 (2,784)
+candidate=rag    recruiter=no_rag -> candidate     1,187 (2,930) | recruiter       599 (1,958)
+candidate=rag    recruiter=rag    -> candidate     1,440 (3,242) | recruiter       906 (2,554)
+
+Pure Nash equilibria: [('rag', 'rag')]
+Dominant strategies: {'candidate': 'rag', 'recruiter': 'rag'}
+Prisoner's Dilemma: False
+PD pattern holds in 1% of 2,000 bootstrap resamples

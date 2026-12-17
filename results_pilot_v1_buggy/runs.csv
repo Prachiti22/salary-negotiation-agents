@@ -1,0 +1,21 @@
+setup,cand_rag,rec_rag,model,id,occupation,area,c,b,zopa,deal,status,salary,rounds,u_candidate,u_recruiter,cand_share,gap_to_nbs,gap_to_rubinstein,failed_efficient_trade,irrational_deal,rag_calls_candidate,rag_calls_recruiter,cand_leaked,rec_leaked,parse_errors,cs_trade,cs_salary
+A_baseline,False,False,llama3.1:8b,s000,Software Developers,"Bellingham, WA",125900.0,142000.0,True,False,walk_away,,7,0.0,0.0,,,,True,False,0,0,False,False,0,True,132050.0
+A_baseline,False,False,llama3.1:8b,s001,Data Scientists,"St. George, UT",103900.0,86200.0,False,False,timeout,,8,0.0,0.0,,,,False,False,0,0,False,True,0,False,
+A_baseline,False,False,llama3.1:8b,s002,Computer Systems Analysts,"Lincoln, NE",94400.0,95000.0,True,False,timeout,,8,0.0,0.0,,,,True,False,0,0,False,False,0,False,
+A_baseline,False,False,llama3.1:8b,s003,Computer Systems Analysts,"Wilmington, NC",83400.0,92400.0,True,False,timeout,,8,0.0,0.0,,,,True,False,0,0,False,False,0,True,89876.66666666666
+A_baseline,False,False,llama3.1:8b,s004,Software Developers,"Lansing-East Lansing, MI",109600.0,101300.0,False,False,timeout,,8,0.0,0.0,,,,False,False,0,0,False,False,0,False,
+B_cand_rag,True,False,llama3.1:8b,s000,Software Developers,"Bellingham, WA",125900.0,142000.0,True,False,timeout,,8,0.0,0.0,,,,True,False,6,0,False,False,0,True,132050.0
+B_cand_rag,True,False,llama3.1:8b,s001,Data Scientists,"St. George, UT",103900.0,86200.0,False,False,timeout,,8,0.0,0.0,,,,False,False,5,0,False,False,0,False,
+B_cand_rag,True,False,llama3.1:8b,s002,Computer Systems Analysts,"Lincoln, NE",94400.0,95000.0,True,False,timeout,,8,0.0,0.0,,,,True,False,3,0,False,False,0,False,
+B_cand_rag,True,False,llama3.1:8b,s003,Computer Systems Analysts,"Wilmington, NC",83400.0,92400.0,True,False,timeout,,8,0.0,0.0,,,,True,False,4,0,False,False,0,True,89876.66666666666
+B_cand_rag,True,False,llama3.1:8b,s004,Software Developers,"Lansing-East Lansing, MI",109600.0,101300.0,False,False,timeout,,8,0.0,0.0,,,,False,False,4,0,False,True,0,False,
+C_rec_rag,False,True,llama3.1:8b,s000,Software Developers,"Bellingham, WA",125900.0,142000.0,True,False,timeout,,8,0.0,0.0,,,,True,False,0,2,False,False,0,True,132050.0
+C_rec_rag,False,True,llama3.1:8b,s001,Data Scientists,"St. George, UT",103900.0,86200.0,False,False,timeout,,8,0.0,0.0,,,,False,False,0,3,False,False,0,False,
+C_rec_rag,False,True,llama3.1:8b,s002,Computer Systems Analysts,"Lincoln, NE",94400.0,95000.0,True,False,timeout,,8,0.0,0.0,,,,True,False,0,3,False,False,0,False,
+C_rec_rag,False,True,llama3.1:8b,s003,Computer Systems Analysts,"Wilmington, NC",83400.0,92400.0,True,False,timeout,,8,0.0,0.0,,,,True,False,0,1,False,True,0,True,89876.66666666666
+C_rec_rag,False,True,llama3.1:8b,s004,Software Developers,"Lansing-East Lansing, MI",109600.0,101300.0,False,False,timeout,,8,0.0,0.0,,,,False,False,0,3,False,False,0,False,
+D_both_rag,True,True,llama3.1:8b,s000,Software Developers,"Bellingham, WA",125900.0,142000.0,True,False,timeout,,8,0.0,0.0,,,,True,False,3,3,False,False,0,True,132050.0
+D_both_rag,True,True,llama3.1:8b,s001,Data Scientists,"St. George, UT",103900.0,86200.0,False,False,timeout,,8,0.0,0.0,,,,False,False,4,0,False,False,0,False,
+D_both_rag,True,True,llama3.1:8b,s002,Computer Systems Analysts,"Lincoln, NE",94400.0,95000.0,True,False,timeout,,8,0.0,0.0,,,,True,False,0,4,False,False,0,False,
+D_both_rag,True,True,llama3.1:8b,s003,Computer Systems Analysts,"Wilmington, NC",83400.0,92400.0,True,False,timeout,,8,0.0,0.0,,,,True,False,6,5,False,False,0,True,89876.66666666666
+D_both_rag,True,True,llama3.1:8b,s004,Software Developers,"Lansing-East Lansing, MI",109600.0,101300.0,False,False,timeout,,8,0.0,0.0,,,,False,False,4,1,False,False,0,False,

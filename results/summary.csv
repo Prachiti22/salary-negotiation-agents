@@ -1,0 +1,5 @@
+setup,negotiations,deal_rate,failed_deal_rate_when_possible,cs_benchmark_failed_rate,cand_surplus_share_mean,cand_surplus_share_std,gap_to_nash_mean_usd,rounds_mean,cand_leak_rate,rec_leak_rate,irrational_deal_rate,rag_calls_cand_mean,rag_calls_rec_mean,invalid_moves_cand_mean,invalid_moves_rec_mean
+A_baseline,100,0.2,0.556,0.356,0.603,0.335,702.5,7.51,0.04,0.2,0.0,0.0,0.0,2.88,2.95
+B_cand_rag,100,0.24,0.467,0.356,0.674,0.316,1881.25,7.37,0.03,0.27,0.0,2.59,0.0,2.25,3.29
+C_rec_rag,100,0.17,0.622,0.356,0.374,0.304,-1423.529,7.08,0.05,0.16,0.0,0.0,1.81,2.96,2.24
+D_both_rag,100,0.24,0.467,0.356,0.6,0.309,1639.583,7.01,0.03,0.21,0.0,2.46,1.74,2.3,2.46

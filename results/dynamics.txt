@@ -1,0 +1,21 @@
+Opening offer vs market median (%), by role:
+role        candidate  recruiter
+setup                           
+A_baseline        5.1      -10.0
+B_cand_rag        8.2      -10.4
+C_rec_rag         5.4      -10.8
+D_both_rag        7.9      -10.2
+
+Within-negotiation change from first to last own offer (% of first offer) and share of
+negotiations with a step against the usual concession direction (candidate raising its ask,
+recruiter lowering its offer):
+                      change_pct  backtrack
+role      setup                            
+candidate A_baseline       1.633      0.818
+          B_cand_rag       3.148      0.849
+          C_rec_rag        2.017      0.753
+          D_both_rag       2.561      0.865
+recruiter A_baseline       6.213      0.457
+          B_cand_rag       9.252      0.312
+          C_rec_rag        6.897      0.544
+          D_both_rag       6.659      0.432

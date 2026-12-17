@@ -1,0 +1,11 @@
+{
+ "model": "llama3.1:8b",
+ "max_rounds": 8,
+ "delta": 0.95,
+ "seed": 42,
+ "first_mover": "recruiter",
+ "value_range": [
+  0.85,
+  1.15
+ ]
+}

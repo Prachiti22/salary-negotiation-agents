@@ -1,0 +1,29 @@
+# environments and caches
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# large or rebuildable data (rebuild with scripts/build_salary_db.py)
+data/chroma/
+data/*.xlsx
+results_n50_backup_runs.csv
+
+# logs
+*.log
+overnight_log*.txt
+
+# report build files
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.log
+report/*.out
+report/*.fls
+report/*.fdb_latexmk
+
+# final report and presentation are not published in this repository
+report/
+*.pdf
+*.pptx
+sensitivity_log.txt
